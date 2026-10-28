@@ -9,6 +9,8 @@
     </p>
   <p align="center">
 call me kat if you and i are strangers , otherwise i use ivy
+      <p align="center">
+          i also go by envy
     <p align="center">
 she/her/they/them for pronouns !
       <p align="center">
@@ -16,9 +18,7 @@ mostly afk or off-tab btw , slow rep prob
 <p align="center">
     song on repeat rn: Aint it fun by Paramore
         <p align="center">
-            sp92(4)6 9w1 . once mistyped as a sp6
-            <p align="center">
-                wants to be like my dear sister (so837)
+            sp92(4)6 9w1
             <p align="center">
                       ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
                       <p align="center">  
@@ -46,8 +46,6 @@ DNI if basic dni criteria...
 +) proships . self-explanatory
 <p align="center">
 please respect all the ships i like. i block freely 
-<p align="center">
-just in case, im a multishipper and im positive that whatever ship you enjoy, i do too
 <p align="center"> 
     +) under 13 or older 20 . 
      <p align="center">  
