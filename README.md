@@ -18,7 +18,7 @@ mostly afk or off-tab btw , slow rep prob
 <p align="center">
     song on repeat rn: Aint it fun by Paramore
         <p align="center">
-            sp92(4)6 9w1
+            typology: sp/sx 92(4)6 9w1 R/L/u[A]n aCh/I/d[E]g phleg/san
             <p align="center">
                       ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
                       <p align="center">  
