@@ -3,6 +3,17 @@
 ``⋆˙⟡ 𝚖𝚢 𝚗𝚒𝚐𝚑𝚝𝚜𝚑𝚊𝚍𝚎 ✧｡٩(ˊᗜˋ )و✧*｡ 
 </p>
 <p align="center">
+    i am very inactive in pt lately. most of you know me through my fsk designs, ig? but im not into fsk that much anymore
+    <p align="center">
+        super busy lately. catching up with studies and life is tiring. 
+        <p align="center">
+            special credits to ash:
+            <p align="center">
+                i can say youre the closest pt friend i have. appreciate it, really
+                <p align="center">
+                    we're gen twins. 
+                    <p align="center">
+                        i always wish the best for you.
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
     <p align="center">
             BASIC INFO
