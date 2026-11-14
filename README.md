@@ -5,7 +5,7 @@
 <p align="center">
     ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
     <p align="center">
-    i am very **inactive** in pt lately due to changes and studies and emotional health. im not into fsk that much anymore
+    i am very inactive in pt lately due to changes and studies and emotional health. im not into fsk that much anymore
     <p align="center">
         super busy lately. catching up with studies and life is tiring. 
         <p align="center">
@@ -20,7 +20,7 @@ call me kat or ivy, i dont mind any
       <p align="center">
           i also go by envy
     <p align="center">
-**she/her/they/them** for pronouns !
+she/her/they/them respectfully
       <p align="center">
 mostly afk or off-tab btw , slow rep prob
 <p align="center">
@@ -49,15 +49,15 @@ LIMITATIONS/BOUNDARIES (important.)
 <p align="center">
 DNI if basic dni criteria...
 <p align="center">
-+) **pedo** . sex jokes are fine unless it goes too far.
++) pedo . sex jokes are fine unless it goes too far.
 <p align="center">
-+) **proships** . self-explanatory
++) proships . self-explanatory
 <p align="center">
 please respect all the ships i like. i block freely 
 <p align="center"> 
     +) under 13 or older 21 . 
      <p align="center">  
-i am **very** sensitive so please mind your words. even the slightest can cut deep.
+i am very sensitive so please mind your words. even the slightest can cut deep.
 
 
 
