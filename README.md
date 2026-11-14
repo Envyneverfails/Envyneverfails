@@ -1,4 +1,4 @@
-<img width="746" height="532" alt="Screenshot 2026-11-14 4 01 59 PM" src="https://github.com/user-attachments/assets/f0d3ca02-e88c-475f-ac3c-4667eee2471a" />
+
 ![damn](https://github.com/user-attachments/assets/f04d644e-6ef0-40e7-842c-b5cca8add94f)
 <p align="center">
 ``⋆˙⟡ 𝚖𝚢 𝚗𝚒𝚐𝚑𝚝𝚜𝚑𝚊𝚍𝚎 ✧｡٩(ˊᗜˋ )و✧*｡ 
@@ -60,6 +60,6 @@ please respect all the ships i like. i block freely
      <p align="center">  
 i am very sensitive so please mind your words. even the slightest can cut deep.
 
-<img src="blob:chrome-untrusted://media-app/5437c08f-8755-47c2-b220-4b4944b60ee0" alt="Screenshot 2026-11-14 4.01.59 PM.png"/><img width="746" height="532" alt="image" src="https://github.com/user-attachments/assets/28c8cc05-1691-4885-80a7-168ee37a1ca9" />
+<img src="blob:chrome-untrusted://media-app/5437c08f-8755-47c2-b220-4b4944b60ee0" alt="Screenshot 2026-11-14 4.01.59 PM.png"/>
 
 
