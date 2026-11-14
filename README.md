@@ -5,18 +5,11 @@
 <p align="center">
     ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
     <p align="center">
-    i am very inactive in pt lately. most of you know me through my fsk designs, ig? but im not into fsk that much anymore
+    i am very inactive in pt lately due to changes and studies and emotional health. im not into fsk that much anymore
     <p align="center">
         super busy lately. catching up with studies and life is tiring. 
         <p align="center">
-            special credits to ash:
-            <p align="center">
-                i can say youre the closest pt friend i have. appreciate it, really
-                <p align="center">
-                    we're gen twins. 
-                    <p align="center">
-                        i always wish the best for you.
-                        <p align="center">
+           appreciate all my dear friends! love y'all sm and wish the best for y'all. always
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
     <p align="center">
             BASIC INFO
