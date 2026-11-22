@@ -22,7 +22,7 @@
   <p align="center">
 call me kat or ivy, i dont mind any
       <p align="center">
-          i also go by envy
+        there is another kat in pony town pls dont misunderstand grr! ill mainly use ivy or envy!
     <p align="center">
 she/her/they/them respectfully
       <p align="center">
