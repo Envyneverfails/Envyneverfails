@@ -56,6 +56,12 @@ DNI if basic dni criteria...
 +) pedo . sex jokes are fine unless it goes too far.
 <p align="center">
 +) proships . self-explanatory
+    <p align="center">
+        racists . homophobic or transphobic 
+        <p align="center">
+            sexualizes minors . 
+            <p align="center">
+                DO NOT FUCKING JOKE ABOUT RAPE OR RACISM OR PEDOPHILES.
 <p align="center">
 please respect all the ships i like. i block freely 
 <p align="center"> 
@@ -63,6 +69,6 @@ please respect all the ships i like. i block freely
      <p align="center">  
 i am very sensitive so please mind your words. even the slightest can cut deep.
 
-<img width="746" height="532" alt="Screenshot 2026-11-14 4 01 59 PM" src="https://github.com/user-attachments/assets/f0d3ca02-e88c-475f-ac3c-4667eee2471a" />
+
 
 
