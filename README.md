@@ -28,7 +28,7 @@ she/her/they/them respectfully
       <p align="center">
 mostly afk or off-tab btw , slow rep prob
 <p align="center">
-    song on repeat rn: Aint it fun by Paramore
+    song on repeat rn: Bubble Pop Electric by Gwen Stefani, Johnny Vulture
         <p align="center">
             typology: sp/sx 92(4)6 9w1 R/L/u[A]n aCh/I/d[E]g phleg/san
             <p align="center">
