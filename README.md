@@ -13,6 +13,8 @@
     <p align="center">
         super busy lately. catching up with studies and life is tiring. 
         <p align="center">
+            not emotionally well. mainly because of missing my parents and wishing i could come back to them.
+        <p align="center">
            appreciate all my dear friends! love y'all sm and wish the best for y'all. always
               <p align="center">
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
