@@ -25,9 +25,9 @@
                discord, instagram, tiktok, etc. are only for irl friends
                 <p align="center">
                 so dont ask for my social media accounts.
-                 <p align="center">
+                
 
-                   
+  <p align="center">                  
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
     <p align="center">
             BASIC INFO
