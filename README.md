@@ -20,6 +20,13 @@
         <p align="center">
            appreciate all my dear friends! love y'all sm and wish the best for y'all. always
               <p align="center">
+              i DO NOT use any other social media to make online friends, only pony town. 
+               <p align="center">
+               discord, instagram, tiktok, etc. are only for irl friends
+                <p align="center">
+                so dont ask for my social media accounts.
+
+                   
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
     <p align="center">
             BASIC INFO
