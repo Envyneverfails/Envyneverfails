@@ -3,6 +3,10 @@
     remaking github page soon
     <p align="center">
 <a href="https://colormytree.me/2026/01M8XP552Z04RJY7B10KDPJWBX">COLOUR MY TREE</a>
+<p align="center">
+please deco tree im in need of them!
+    <p align="center">
+    would rlly lighten up my christmas if i see all the wonderful things ppl wish for me
 
     
 ![damn](https://github.com/user-attachments/assets/f04d644e-6ef0-40e7-842c-b5cca8add94f)
