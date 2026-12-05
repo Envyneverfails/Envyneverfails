@@ -23,7 +23,7 @@
                <p align="center">
                discord, instagram, tiktok, etc. are only for irl friends
                 <p align="center">
-                so dont ask for my social media accounts.
+                so dont ask for my socials.
                 
 
   <p align="center">                  
