@@ -11,7 +11,7 @@
 <p align="center">
     ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
     <p align="center">
-    i am very inactive in pt lately due to changes and studies and emotional health. im not into fsk that much anymore
+    can inactive in pt lately due to changes and studies and emotional health. im not into fsk that much anymore
     <p align="center">
         super busy lately. catching up with studies and life is tiring. 
         <p align="center">
